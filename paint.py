@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 # Author: Karandeep Chahal
@@ -5,7 +7,6 @@
 
 # Pet project to help me paint
 
-#!/usr/bin/env python3
 import sys
 import gi
 import cairo
