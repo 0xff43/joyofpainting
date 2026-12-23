@@ -18,3 +18,9 @@ Because PyGObject binds to system GNOME libraries, install the GTK 4, libadwaita
   ```bash
   sudo apt update
   sudo apt install python3-gi python3-gi-cairo gir1.2-gtk-4.0 gir1.2-adw-1 python3-pil
+
+- **Fedora**
+  ```bash
+  sudo dnf install python3-gobject gtk4 libadwaita python3-pillow
+
+<img src="assets/demo.png" alt="Image Color Picker screenshot" width="720">
